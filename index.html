@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shadedkin Studios</title>
-  <meta name="description" content="Official website of Shadedkin Studios. Dungeon Ranker is now available on Google Play.">
+  <meta name="description" content="Official website of Shadedkin Studios. Dungeon Ranker is available now. Faultline Swarm is coming soon to Android.">
   <link rel="stylesheet" href="/assets/style.css">
   <style>
     .play-cta {
@@ -18,6 +18,7 @@
     }
     .play-cta:hover { background: #d1caff; color: var(--bg, #090c12); text-decoration: underline; }
     .play-cta:focus-visible { outline: 2px solid var(--text, #eef2f7); outline-offset: 4px; }
+    @media(max-width:640px){.nav{align-items:flex-start;flex-direction:column;gap:.4rem;padding:1rem 0}.nav-links{gap:.4rem 1rem}.hero{padding:0}main{padding:2rem 0}.card{padding:1rem}}
   </style>
 </head>
 <body>
@@ -25,7 +26,7 @@
     <nav class="nav" aria-label="Primary">
       <a class="brand" href="/">Shadedkin Studios</a>
       <div class="nav-links">
-        <a href="/privacy/">Privacy</a>
+        <a href="/faultline-swarm/">Faultline Swarm</a><a href="/privacy/">Dungeon Ranker privacy</a>
         <a href="mailto:shadedkinstudios@gmail.com">Contact</a>
       </div>
     </nav>
@@ -34,7 +35,15 @@
     <section class="hero">
       <div class="eyebrow">Independent game studio</div>
       <h1>Shadedkin Studios</h1>
-      <p class="lede">Developer and publisher of <strong>Dungeon Ranker</strong>, a dark-fantasy Android game built for Google Play.</p>
+      <p class="lede">Independent Android games from Shadedkin Studios.</p>
+      <div class="card" style="overflow:hidden;border-color:#375864">
+        <a href="/faultline-swarm/" aria-label="Explore Faultline Swarm"><img src="/faultline-swarm-wiki/assets/kestrel.png" alt="A technician faces an armored creature across a glowing relay beam" width="1024" height="500" style="display:block;width:100%;height:auto;border-radius:9px;margin-bottom:1.3rem"></a>
+        <span class="badge" style="color:#79eee7">Coming soon to Google Play</span>
+        <h2 style="margin:1rem 0 .5rem">Faultline Swarm</h2>
+        <p>Step on two relays, cut across the beam and let the swarm follow. Fight through 50 sectors of a mining outpost as one of three suit pilots.</p>
+        <p><a class="play-cta" style="background:#79eee7" href="/faultline-swarm/">Explore Faultline Swarm</a></p>
+        <a href="/faultline-swarm-wiki/">Player wiki</a> &nbsp; · &nbsp; <a href="/faultline-swarm/privacy/">Privacy policy</a>
+      </div>
       <div class="card">
         <span class="badge">Dungeon Ranker</span>
         <h2>Now available on Android</h2>
