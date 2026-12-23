@@ -7,17 +7,28 @@
   <meta name="description" content="Official website of Shadedkin Studios. Dungeon Ranker is available now. Faultline Swarm is coming soon to Android.">
   <link rel="stylesheet" href="/assets/style.css">
   <style>
+    .hero { padding-top: 0; }
+    .card { overflow: hidden; scroll-margin-top: 1rem; border-color: var(--edge); }
+    .swarm { --tone: #79eee7; --edge: #375864; }
+    .ranker { --tone: #ffcf84; --edge: #685432; }
+    .cover { display: block; border-radius: 9px; margin-bottom: 1.3rem; }
+    .cover img { display: block; width: 100%; height: auto; border-radius: inherit; }
+    .card h2 { margin: .9rem 0 .5rem; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+    .card .badge { color: var(--tone); border-color: var(--edge); background: var(--bg); }
+    .resources { display: flex; gap: .8rem; align-items: center; color: var(--muted); flex-wrap: wrap; }
+    .resources a { color: var(--tone); text-underline-offset: .2em; }
     .play-cta {
       display: inline-block;
       padding: .65rem 1rem;
       border-radius: .5rem;
-      background: var(--accent-2, #b5aaff);
+      background: var(--tone);
       color: var(--bg, #090c12);
       font-weight: 700;
       text-decoration: none;
     }
-    .play-cta:hover { background: #d1caff; color: var(--bg, #090c12); text-decoration: underline; }
+    .play-cta:hover { background: #fff; color: var(--bg, #090c12); text-decoration: underline; }
     .play-cta:focus-visible { outline: 2px solid var(--text, #eef2f7); outline-offset: 4px; }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     @media(max-width:640px){.nav{align-items:flex-start;flex-direction:column;gap:.4rem;padding:1rem 0}.nav-links{gap:.4rem 1rem}.hero{padding:0}main{padding:2rem 0}.card{padding:1rem}}
   </style>
 </head>
@@ -26,7 +37,7 @@
     <nav class="nav" aria-label="Primary">
       <a class="brand" href="/">Shadedkin Studios</a>
       <div class="nav-links">
-        <a href="/faultline-swarm/">Faultline Swarm</a><a href="/privacy/">Dungeon Ranker privacy</a>
+        <a href="#faultline-swarm">Faultline Swarm</a><a href="#dungeon-ranker">Dungeon Ranker</a>
         <a href="mailto:shadedkinstudios@gmail.com">Contact</a>
       </div>
     </nav>
@@ -36,25 +47,22 @@
       <div class="eyebrow">Independent game studio</div>
       <h1>Shadedkin Studios</h1>
       <p class="lede">Independent Android games from Shadedkin Studios.</p>
-      <div class="card" style="overflow:hidden;border-color:#375864">
-        <a href="/faultline-swarm/" aria-label="Explore Faultline Swarm"><img src="/faultline-swarm-wiki/assets/kestrel.png" alt="A technician faces an armored creature across a glowing relay beam" width="1024" height="500" style="display:block;width:100%;height:auto;border-radius:9px;margin-bottom:1.3rem"></a>
-        <span class="badge" style="color:#79eee7">Coming soon to Google Play</span>
-        <h2 style="margin:1rem 0 .5rem">Faultline Swarm</h2>
+      <article class="card swarm" id="faultline-swarm" aria-labelledby="swarm-title">
+        <a class="cover" href="/faultline-swarm/" aria-label="Explore Faultline Swarm"><img src="/faultline-swarm-wiki/assets/kestrel.png" alt="A technician faces an armored creature across a glowing relay beam" width="1024" height="500"></a>
+        <span class="badge">Coming soon to Google Play</span>
+        <h2 id="swarm-title">Faultline Swarm</h2>
         <p>Step on two relays, cut across the beam and let the swarm follow. Fight through 50 sectors of a mining outpost as one of three suit pilots.</p>
-        <p><a class="play-cta" style="background:#79eee7" href="/faultline-swarm/">Explore Faultline Swarm</a></p>
-        <a href="/faultline-swarm-wiki/">Player wiki</a> &nbsp; · &nbsp; <a href="/faultline-swarm/privacy/">Privacy policy</a>
-      </div>
-      <div class="card">
-        <span class="badge">Dungeon Ranker</span>
-        <h2>Now available on Android</h2>
-        <p>Released on <time datetime="2026-12-01">December 1, 2026</time>.</p>
-        <p>Dungeon Ranker is a single-player, turn-based dungeon roguelite RPG. Choose one starting hero from six options and grow your roster across 24 classes through play or optional purchases.</p>
-<p>First-time setup requires internet access and Google Play Games sign-in. Standard play requires an internet connection. Offline play requires Patron&#39;s Crest (a one-time purchase) or an active Ranker&#39;s Pass subscription verified online every 72 hours.</p>
-<p>Contains ads and optional in-app purchases, including randomized items. Earned or purchased Sigils can be spent on random equipment.</p>
+        <p><a class="play-cta" href="/faultline-swarm/">Explore Faultline Swarm</a></p>
+        <div class="resources"><a href="/faultline-swarm-wiki/">Player wiki</a><span aria-hidden="true">·</span><a href="/faultline-swarm/privacy/">Privacy policy</a></div>
+      </article>
+      <article class="card ranker" id="dungeon-ranker" aria-labelledby="ranker-title">
+        <a class="cover" href="https://play.google.com/store/apps/details?id=com.shadedkinstudios.dungeonranker" aria-label="Dungeon Ranker on Google Play"><img src="/assets/dungeon-ranker.png" alt="A lone adventurer descends from a torchlit city into a blue abyss" width="1024" height="500"></a>
+        <span class="badge">Available now on Google Play</span>
+        <h2 id="ranker-title">Dungeon Ranker</h2>
+        <p>Choose your Ranker and descend into the Everdeep. Read enemy attacks, time your guard and hunt down bosses for rare gear in this turn-based dungeon roguelite with 24 classes.</p>
         <p><a class="play-cta" href="https://play.google.com/store/apps/details?id=com.shadedkinstudios.dungeonranker">Get it on Google Play</a></p>
-        <p><a href="https://shadedkinstudios.github.io/wiki/">Dungeon Ranker Wiki</a></p>
-        <p><a href="/privacy/">Read the Dungeon Ranker Privacy Policy</a></p>
-      </div>
+        <div class="resources"><a href="/wiki/">Player wiki</a><span aria-hidden="true">·</span><a href="/privacy/">Privacy policy</a></div>
+      </article>
     </section>
   </main>
   <footer>
