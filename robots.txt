@@ -1,1 +1,2 @@
 Sitemap: https://shadedkinstudios.github.io/faultline-swarm-wiki/sitemap.xml
+Sitemap: https://shadedkinstudios.github.io/wiki/sitemap.xml
